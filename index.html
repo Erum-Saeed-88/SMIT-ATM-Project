@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Machine</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-------Welcome Screen Section------>
+
+  <div class="welcome-screen" id="welcomeScreen">
+    <img src="./images/depositphotos_195597630-stock-illustration-logo-swoosh-ellipse-green-letter-removebg-preview.png" alt="bank Logo"/>
+    <h2>Welcome to IslamicBank</h2>
+    <p>Please insert your card in the slot..!!</p>
+
+    <div class="slot-area">
+      <div class="atm-card" id="atmCard"><img src="./images/credit-card-design-mix-silver-260nw-1118794133-removebg-preview.png" alt=""></div>
+    </div>
+
+    <button class="btn btn-light fw-bold" id="proceedBtn">Proceed</button>
+    <p class="text-light mt-4 small mb-0">© 2025 Made by | Erum Naz. All rights reserved.</p>
+  </div>
+
+  <!-- ---------- ATM Operation Screen --------- -->
+   
+  <div class="atm-container" id="atmContainer">
+    <h3 class="mb-3">IslamicBank ATM</h3>
+
+    <input type="number" id="amount" class="form-control mb-3" placeholder="Enter amount" />
+
+    <div class="d-grid gap-2">
+      <button class="btn btn-success" onclick="deposit()">Deposit</button>
+      <button class="btn btn-warning" onclick="withdraw()">Withdraw</button>
+      <button class="btn btn-info" onclick="checkBalance()">Check Balance</button>
+    </div>
+
+    <div class="message" id="message">Choose a transaction...</div>
+    <div class="cash" id="cashOut">Transaction Complete</div>
+    <p class="text-light mt-4 small mb-0">© 2025 Made by | Erum Naz. All rights reserved.</p>
+  </div>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+    body {
+      background: linear-gradient(180deg, darkolivegreen, olive);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+    }
+
+    /* ---------- Welcome Screen ---------- */
+    .welcome-screen {
+      background:darkolivegreen;
+      border: 2px solid whitesmoke;
+      border-radius: 16px;
+      padding: 40px 60px;
+      text-align: center;
+      width: 400px;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 1s ease;
+    }
+
+    .welcome-screen h2 {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .welcome-screen img {
+      width: 70px;
+      margin-bottom: 10px;
+    }
+
+    .slot-area {
+      background:burlywood;
+      border-radius: 6px;
+      width: 200px;
+      height: 40px;
+      margin: 20px auto;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .atm-card {
+      position: absolute;
+      top: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 140px;
+      height: 40px;
+      border-radius: 6px;
+      color: white;
+      font-weight: bold;
+      text-align: center;
+      line-height: 40px;
+      transition: top 0.6s ease;
+    }
+    .atm-card img {
+      width: 100px;
+      
+    }
+
+    .atm-card.insert {
+      top: 5px;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: scale(0.95);}
+      to {opacity: 1; transform: scale(1);}
+    }
+
+    /* ---------- ATM Operations ---------- */
+    .atm-container {
+      display: none;
+      background: darkolivegreen;
+      border: 2px solid whitesmoke;
+      border-radius: 16px;
+      padding: 30px;
+      text-align: center;
+      width: 420px;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 1s ease;
+    }
+
+    .atm-container input {
+      text-align: center;
+    }
+
+    .cash {
+      display: inline-flex;
+      margin-top: 20px;
+      font-size: 18px;
+      color: #00ff99;
+      animation: cashOut 1s ease-in 0s;
+    }
+
+    @keyframes cashOut {
+      0% { transform: translateY(0); opacity:0; }
+      50% {
+      trasform: translateY(-15); opasity:0.5; }
+      100% { transform: translateY(-30px); opacity: 1; }
+    }
+
+    .message {
+      min-height: 50px;
+      margin-top: 15px;
+      color: #fff;
+      font-weight: 500;
+    }
